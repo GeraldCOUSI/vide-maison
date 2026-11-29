@@ -352,7 +352,7 @@
    "piece": "Mezzanine",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhs5fw5-mwhs5lnijlza.jpg",
@@ -360,7 +360,7 @@
     }
    ],
    "dispoLe": 1794743880120,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
