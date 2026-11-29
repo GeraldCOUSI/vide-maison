@@ -893,7 +893,7 @@
    "piece": "Cuisine",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhtlaqa-mwhtlj2lof5r.jpg",
@@ -901,7 +901,7 @@
     }
    ],
    "dispoLe": 1794746293112,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
