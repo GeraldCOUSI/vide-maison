@@ -1415,7 +1415,7 @@
    "piece": "Salle HC",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhujmd0-mwhuk3z0kdi7.jpg",
@@ -1423,7 +1423,7 @@
     }
    ],
    "dispoLe": 1794747918216,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
