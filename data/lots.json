@@ -798,7 +798,7 @@
    "piece": "Jardin",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhta4vl-mwhta9ej8tn8.jpg",
@@ -806,7 +806,7 @@
     }
    ],
    "dispoLe": 1794745769838,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
