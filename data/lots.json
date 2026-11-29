@@ -1567,7 +1567,7 @@
    "piece": "Bureau",
    "description": "Batterie à changer",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhusda3-mwhush5uiolf.jpg",
@@ -1575,7 +1575,7 @@
     }
    ],
    "dispoLe": 1794748298494,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
