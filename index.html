@@ -443,7 +443,8 @@ function render(){
     </div>
     <main class="grid" id="grid" aria-live="polite"></main>
     <footer>Les statuts sont mis à jour au fil des réservations. Un lot réservé peut redevenir disponible.
-      <button class="linkbtn" data-act="${admin?"token":"login"}">${admin?"Clé GitHub":"Gestion"}</button></footer>
+      <button class="linkbtn" data-act="${admin?"token":"login"}">${admin?"Clé GitHub":"Gestion"}</button>
+      <button type="button" class="linkbtn" data-configuration>⚙ Configuration</button></footer>
   </div>
   <button class="btn primary fab" data-act="new" ${r==="admin"?"":"hidden"}>+ Nouveau lot</button>
   <div id="layer"></div>`;
@@ -900,5 +901,17 @@ setInterval(async()=>{ if(layerKind||saving) return; const before=JSON.stringify
 })();
 </script>
 
+<script src="configuration-application.js"></script>
+<script>
+// Réglages propres à cet appareil, affichés dans la page Configuration.
+window.reglagesAppareil = () => {
+  let cle = "", profil = "";
+  try { cle = localStorage.getItem("vm-token") || ""; profil = localStorage.getItem("vm-profil") || localStorage.getItem("vm-famille") || ""; } catch (e) {}
+  return [
+    { libelle: "Mode gestion", valeur: cle ? "clé GitHub enregistrée sur cet appareil" : "pas de clé GitHub sur cet appareil" },
+    { libelle: "Profil d'accès", valeur: profil ? "lien de profil mémorisé" : "lien public" },
+  ];
+};
+</script>
 </body>
 </html>

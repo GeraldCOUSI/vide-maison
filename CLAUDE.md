@@ -62,3 +62,9 @@ Lot : `id`, `no`, `titre`, `categorie`, `piece`, `description`, `prix` ("" = fai
 
 `parametres-application.json` (racine, publié) : fichier standard des applications de Gérald, lu par le Catalogue
 des applications pour tenir la fiche du vide-maison à jour (stockage). Paramètres non secrets uniquement.
+
+## Page Configuration commune
+
+`configuration-application.js` : composant commun aux applications de Gérald (identique dans chaque dépôt, ne pas
+le modifier ici seul) ; bouton « ⚙ Configuration » du pied de page ; réglages de l'appareil décrits par
+`window.reglagesAppareil` en bas d'`index.html`.
