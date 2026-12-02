@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "application": "Vide-maison",
+  "depot": "GeraldCOUSI/vide-maison",
+  "stockage": {
+    "type": "json_github"
+  }
+}

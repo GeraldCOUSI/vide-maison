@@ -57,3 +57,8 @@ Lot : `id`, `no`, `titre`, `categorie`, `piece`, `description`, `prix` ("" = fai
   à partir du nom des catégories, du dictionnaire `KW` et des lots déjà classés. Un choix manuel n'est plus remplacé.
 - Nouveau lot : « Réservé à la Famax » activé par défaut, « Réservé aux acheteurs maison » désactivé.
 - Réservation des visiteurs : par SMS (pas de réservation en ligne), enregistrée ensuite par l'administrateur.
+
+## Fichier lu par le Catalogue
+
+`parametres-application.json` (racine, publié) : fichier standard des applications de Gérald, lu par le Catalogue
+des applications pour tenir la fiche du vide-maison à jour (stockage). Paramètres non secrets uniquement.
