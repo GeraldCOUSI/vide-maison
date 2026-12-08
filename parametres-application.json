@@ -4,5 +4,6 @@
   "depot": "GeraldCOUSI/vide-maison",
   "stockage": {
     "type": "json_github"
-  }
+  },
+  "icone": "icones/icone-192.png"
 }

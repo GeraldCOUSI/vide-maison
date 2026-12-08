@@ -68,3 +68,10 @@ des applications pour tenir la fiche du vide-maison à jour (stockage). Paramèt
 `configuration-application.js` : composant commun aux applications de Gérald (identique dans chaque dépôt, ne pas
 le modifier ici seul) ; bouton « ⚙ Configuration » du pied de page ; réglages de l'appareil décrits par
 `window.reglagesAppareil` en bas d'`index.html`.
+
+## Icônes
+
+`icones/` : fabriquées par `outils/generer-icones.py` du dépôt Catalogue à partir d'une seule image (méthode § 6.7) ;
+déclarées dans `index.html` (favicon, apple-touch-icon) et dans `parametres-application.json` (`icone`, reprise par le
+Catalogue). **Pas de `manifest.webmanifest`** : son `start_url` fixe ferait perdre le code `?acces=…` de l'icône
+d'écran d'accueil.
