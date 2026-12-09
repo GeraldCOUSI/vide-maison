@@ -969,7 +969,7 @@
    "piece": "Chambre principale",
    "description": "",
    "prix": "",
-   "statut": "reserve",
+   "statut": "dispo",
    "photos": [
     {
      "id": "photos/lmwhtvns6-mwhtvw4ysx9o.jpg",
@@ -977,7 +977,7 @@
     }
    ],
    "dispoLe": 1794746783980,
-   "reservePour": "Magali",
+   "reservePour": "",
    "reserveFoyer": true
   },
   {
