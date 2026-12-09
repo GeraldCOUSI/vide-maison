@@ -646,7 +646,7 @@
    "piece": "Chambre Elise",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhslwg0-mwhsmec46pgc.jpg",
@@ -654,7 +654,7 @@
     }
    ],
    "dispoLe": 1794744648243,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
