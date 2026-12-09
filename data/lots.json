@@ -532,7 +532,7 @@
    "piece": "Chambre Jérémie",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhsehec-mwhsewbyx12y.jpg",
@@ -540,7 +540,7 @@
     }
    ],
    "dispoLe": 1794744296980,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
