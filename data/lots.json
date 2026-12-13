@@ -855,7 +855,7 @@
    "piece": "Entrée",
    "description": "",
    "prix": "",
-   "statut": "dispo",
+   "statut": "reserve",
    "photos": [
     {
      "id": "photos/lmwhtiba7-mwhtilqoj2st.jpg",
@@ -863,7 +863,7 @@
     }
    ],
    "dispoLe": 1794746153754,
-   "reservePour": "",
+   "reservePour": "Magali",
    "reserveFoyer": true
   },
   {
